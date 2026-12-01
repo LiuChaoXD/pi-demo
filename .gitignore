@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node (optional TypeScript SDK examples)
+node_modules/
+
+# Credentials
+.env
+.pi/auth.json
+
+# pi generated / runtime state
+.pi/mcp.json
+.pi/npm/
+.pi/sessions/
+.pi/pi-subagents/
+.pi/missions/
+
+# System files
+.DS_Store
